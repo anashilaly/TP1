@@ -1,0 +1,9 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorBackground">#E8F3E9</color>
+    <color name="colorPrimary">#5D4037</color>
+    <color name="colorPrimaryDark">#4E342E</color>
+    <color name="colorAccent">#4a8c55</color>
+</resources>
